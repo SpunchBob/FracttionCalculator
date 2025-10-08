@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\FractionCalculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D76F9380-39ED-43A7-ADD8-554D83FC3BDB}|FractionCalculatorModel\\FractionCalculatorModel.csproj|c:\\users\\user\\source\\repos\\fractioncalculator\\fractioncalculatormodel\\fraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D76F9380-39ED-43A7-ADD8-554D83FC3BDB}|FractionCalculatorModel\\FractionCalculatorModel.csproj|solutionrelative:fractioncalculatormodel\\fraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}|FractionCalculatorView\\FractionCalculatorView.csproj|C:\\Users\\User\\source\\repos\\FractionCalculator\\fractioncalculatorview\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}|FractionCalculatorView\\FractionCalculatorView.csproj|solutionrelative:fractioncalculatorview\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}|FractionCalculatorView\\FractionCalculatorView.csproj|C:\\Users\\User\\source\\repos\\FractionCalculator\\fractioncalculatorview\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}|FractionCalculatorView\\FractionCalculatorView.csproj|solutionrelative:fractioncalculatorview\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|FractionCalculatorModel||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|FractionCalculatorView||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 312,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FractionCalculator\\FractionCalculatorView\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "FractionCalculatorView\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FractionCalculator\\FractionCalculatorView\\MainWindow.xaml",
+              "RelativeToolTip": "FractionCalculatorView\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-06T14:34:11.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FractionCalculatorView",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FractionCalculator\\FractionCalculatorView\\FractionCalculatorView.csproj",
+              "RelativeDocumentMoniker": "FractionCalculatorView\\FractionCalculatorView.csproj",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FractionCalculator\\FractionCalculatorView\\FractionCalculatorView.csproj",
+              "RelativeToolTip": "FractionCalculatorView\\FractionCalculatorView.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-06T17:43:48.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FractionCalculatorModel",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FractionCalculator\\FractionCalculatorModel\\FractionCalculatorModel.csproj",
+              "RelativeDocumentMoniker": "FractionCalculatorModel\\FractionCalculatorModel.csproj",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FractionCalculator\\FractionCalculatorModel\\FractionCalculatorModel.csproj",
+              "RelativeToolTip": "FractionCalculatorModel\\FractionCalculatorModel.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-06T17:43:10.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Fraction.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FractionCalculator\\FractionCalculatorModel\\Fraction.cs",
+              "RelativeDocumentMoniker": "FractionCalculatorModel\\Fraction.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FractionCalculator\\FractionCalculatorModel\\Fraction.cs",
+              "RelativeToolTip": "FractionCalculatorModel\\Fraction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T17:31:50.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FractionCalculator\\FractionCalculatorView\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "FractionCalculatorView\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FractionCalculator\\FractionCalculatorView\\MainWindow.xaml.cs",
+              "RelativeToolTip": "FractionCalculatorView\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:34:10.63Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 238,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 106,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

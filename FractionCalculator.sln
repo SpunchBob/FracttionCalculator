@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FractionCalculatorView", "FractionCalculatorView\FractionCalculatorView.csproj", "{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FractionCalculatorModel", "FractionCalculatorModel\FractionCalculatorModel.csproj", "{D76F9380-39ED-43A7-ADD8-554D83FC3BDB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D76F9380-39ED-43A7-ADD8-554D83FC3BDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D76F9380-39ED-43A7-ADD8-554D83FC3BDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D76F9380-39ED-43A7-ADD8-554D83FC3BDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D76F9380-39ED-43A7-ADD8-554D83FC3BDB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4D897490-7052-4410-83D0-32E21F78621C}
+	EndGlobalSection
+EndGlobal
