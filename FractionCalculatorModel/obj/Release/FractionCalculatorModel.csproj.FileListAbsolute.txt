@@ -1,0 +1,9 @@
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\bin\Release\FractionCalculatorModel.dll
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\bin\Release\FractionCalculatorModel.pdb
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\bin\Release\WpfMath.dll
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\bin\Release\XamlMath.Shared.dll
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\obj\Release\FractionCalculatorModel.csproj.AssemblyReference.cache
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\obj\Release\FractionCalculatorModel.csproj.CoreCompileInputs.cache
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\obj\Release\Fraction.41C4ED1B.Up2Date
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\obj\Release\FractionCalculatorModel.dll
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\obj\Release\FractionCalculatorModel.pdb

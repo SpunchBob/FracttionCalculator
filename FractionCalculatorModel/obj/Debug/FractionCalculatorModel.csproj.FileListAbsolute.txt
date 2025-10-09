@@ -7,3 +7,12 @@ C:\Users\User\source\repos\FractionCalculator\FractionCalculatorModel\obj\Debug\
 C:\Users\User\source\repos\FractionCalculator\FractionCalculatorModel\obj\Debug\Fraction.41C4ED1B.Up2Date
 C:\Users\User\source\repos\FractionCalculator\FractionCalculatorModel\obj\Debug\FractionCalculatorModel.dll
 C:\Users\User\source\repos\FractionCalculator\FractionCalculatorModel\obj\Debug\FractionCalculatorModel.pdb
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\bin\Debug\FractionCalculatorModel.dll
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\bin\Debug\FractionCalculatorModel.pdb
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\bin\Debug\WpfMath.dll
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\bin\Debug\XamlMath.Shared.dll
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\obj\Debug\FractionCalculatorModel.csproj.AssemblyReference.cache
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\obj\Debug\FractionCalculatorModel.csproj.CoreCompileInputs.cache
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\obj\Debug\Fraction.41C4ED1B.Up2Date
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\obj\Debug\FractionCalculatorModel.dll
+C:\Users\Шура\Desktop\C#\FractionCalculator\FractionCalculatorModel\obj\Debug\FractionCalculatorModel.pdb

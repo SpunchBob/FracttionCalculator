@@ -6,14 +6,406 @@
         xmlns:local="clr-namespace:FractionCalculatorView"
         xmlns:math="clr-namespace:WpfMath.Controls;assembly=WpfMath"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="300">
+        Title="Fraction calculator" Height="200" Width="300" Icon="/calculator.png">
+    <Window.Resources>
+
+        <Style x:Key="NoArrowComboBox" TargetType="{x:Type ComboBox}">
+    <Setter Property="Background" Value="Transparent"/>
+    <Setter Property="BorderBrush" Value="Transparent"/>
+    <Setter Property="BorderThickness" Value="0"/>
+    <Setter Property="Padding" Value="0"/>
+    <Setter Property="Foreground" Value="Black"/>
+    <Setter Property="HorizontalContentAlignment" Value="Center"/>
+    <Setter Property="VerticalContentAlignment" Value="Center"/>
+    
+    <Setter Property="Template">
+        <Setter.Value>
+            <ControlTemplate TargetType="{x:Type ComboBox}">
+                <Grid x:Name="MainGrid">
+                    <ToggleButton x:Name="ToggleButton"
+                                  Background="Transparent"
+                                  BorderBrush="Transparent"
+                                  BorderThickness="0"
+                                  IsChecked="{Binding IsDropDownOpen, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}"
+                                  Padding="0">
+                        <ToggleButton.Template>
+                            <ControlTemplate TargetType="{x:Type ToggleButton}">
+                                <Border Background="Transparent"
+                                        BorderBrush="Transparent"
+                                        BorderThickness="0">
+                                    <ContentPresenter x:Name="ContentSite"
+                                                      Content="{TemplateBinding Content}"
+                                                      ContentTemplate="{TemplateBinding ContentTemplate}"
+                                                      HorizontalAlignment="Center"
+                                                      VerticalAlignment="Center"/>
+                                </Border>
+                            </ControlTemplate>
+                        </ToggleButton.Template>
+                        
+                        <ToggleButton.Content>
+                            <ContentPresenter Content="{TemplateBinding SelectionBoxItem}"
+                                              ContentTemplate="{TemplateBinding SelectionBoxItemTemplate}"
+                                              HorizontalAlignment="Center"
+                                              VerticalAlignment="Center"/>
+                        </ToggleButton.Content>
+                    </ToggleButton>
+
+                    <Popup x:Name="PART_Popup"
+                           Placement="Bottom"
+                           PlacementTarget="{Binding ElementName=MainGrid}"
+                           AllowsTransparency="True"
+                           IsOpen="{Binding IsDropDownOpen, RelativeSource={RelativeSource TemplatedParent}}">
+                        <Border Background="White"
+                                BorderBrush="#FFABADB3"
+                                BorderThickness="1"
+                                CornerRadius="2">
+                            <ScrollViewer MaxHeight="150">
+                                <ItemsPresenter/>
+                            </ScrollViewer>
+                        </Border>
+                    </Popup>
+                </Grid>
+            </ControlTemplate>
+        </Setter.Value>
+    </Setter>
+</Style>
+
+        <Style x:Name="TextBox_Style" TargetType="TextBox">
+
+            <Setter Property="Template">
+
+                <Setter.Value>
+
+                    <ControlTemplate TargetType="{x:Type TextBox}">
+                        <Border x:Name="tb_border"
+                                Background="White"
+                                BorderBrush="Black"
+                                BorderThickness="1"
+                                CornerRadius="4"
+                                >
+                            <Grid>
+                                <ScrollViewer 
+                                    x:Name="PART_ContentHost" 
+                                    Focusable="False" 
+                                    HorizontalScrollBarVisibility="Hidden" 
+                                    VerticalScrollBarVisibility="Hidden"
+                                    Margin="2"
+                                    FontSize="16"/>
+                            </Grid>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="tb_border" Property="Background" Value="LightGray"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+
+                </Setter.Value>
+
+            </Setter>
+
+        </Style>
+
+        <Style x:Name="Button_Style" TargetType="Button">
+
+            <Setter Property="Template">
+
+                <Setter.Value>
+
+                    <ControlTemplate TargetType="{x:Type Button}">
+                        <Border x:Name="button_border"
+                                Background="WhiteSmoke"
+                                BorderBrush="Black"
+                                BorderThickness="1"
+                                CornerRadius="4"
+                                >
+                            <ContentPresenter
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="button_border" Property="Background" Value="#ffffff"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="button_border" Property="Background" Value="LightGray"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+
+                </Setter.Value>
+
+            </Setter>
+
+        </Style>
+
+    </Window.Resources>
+
     <Grid>
-        <math:FormulaControl
-            x:Name="fractionFormula"
-            Width="200"
-            Height="100"
+
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition Height="32"/>
+        </Grid.RowDefinitions>
+
+        <Border
+            Background="WhiteSmoke"
+            BorderBrush="Black"
+            BorderThickness="1"
+            CornerRadius="10"
             HorizontalAlignment="Center"
             VerticalAlignment="Center"
-            />
+            Width="260"
+            Height="120"
+            >
+            <Grid>
+
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition Height="90"/>
+                </Grid.RowDefinitions>
+
+                <Grid Grid.Row="1">
+
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="24"/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition Width="24"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Grid Grid.Column="1">
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition/>
+                            <RowDefinition Height="8"/>
+                            <RowDefinition/>
+                        </Grid.RowDefinitions>
+
+                        <TextBox Grid.Row="0" 
+                        x:Name="textBoxNumeratorA"
+                        Width="32"
+                        Height="32"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center"
+                        HorizontalContentAlignment="Center"
+                        VerticalContentAlignment="Center"
+                        Margin="0, 0, 0, 0"
+                        />
+
+                        <TextBox Grid.Row="2" 
+                        x:Name="textBoxDenominatorA"
+                        Width="32"
+                        Height="32"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Top"
+                        HorizontalContentAlignment="Center"
+                        VerticalContentAlignment="Center"
+                        Margin="0, 0, 0, 0"
+                         />
+
+                        <Rectangle 
+                            Margin="0, 1, 0, 0"
+                            HorizontalAlignment="Center" 
+                            Height="2" 
+                            Grid.Row="1" 
+                            Stroke="Black" 
+                            VerticalAlignment="Top" 
+                            Width="32" 
+                            RenderTransformOrigin="0.5,0.5">
+                            <Rectangle.RenderTransform>
+                                <TransformGroup>
+                                    <ScaleTransform ScaleY="1"/>
+                                    <SkewTransform/>
+                                    <RotateTransform/>
+                                    <TranslateTransform/>
+                                </TransformGroup>
+                            </Rectangle.RenderTransform>
+                        </Rectangle>
+
+                    </Grid>
+                    <Border 
+                        Grid.Column="2"
+                        Background="White"
+                        BorderBrush="Black"
+                        BorderThickness="1"
+                        CornerRadius="2"
+                        Width="32"
+                        Height="32">
+                        <ComboBox 
+                            x:Name="Opeartion"
+                            Style="{StaticResource NoArrowComboBox}"
+                            Width="32"
+                            Height="32"
+                            VerticalAlignment="Center"
+                            HorizontalAlignment="Center"
+                            HorizontalContentAlignment="Center"
+                            VerticalContentAlignment="Center">
+                            <ComboBoxItem Height="32"
+                                          HorizontalContentAlignment="Center"
+                                          VerticalContentAlignment="Center">
+                                <ComboBoxItem.Content>
+                                    <math:FormulaControl Formula="+" Scale="16"/>
+                                </ComboBoxItem.Content>
+                            </ComboBoxItem>
+                            <ComboBoxItem Height="32"
+                                          HorizontalContentAlignment="Center"
+                                          VerticalContentAlignment="Center">
+                                <ComboBoxItem.Content>
+                                    <math:FormulaControl Formula="-"/>
+                                </ComboBoxItem.Content>
+                            </ComboBoxItem>
+                            <ComboBoxItem Height="32"
+                                          HorizontalContentAlignment="Center"
+                                          VerticalContentAlignment="Center">
+                                <ComboBoxItem.Content>
+                                    <math:FormulaControl Formula="\times" Scale="16"/>
+                                </ComboBoxItem.Content>
+                            </ComboBoxItem>
+                            <ComboBoxItem Height="32"
+                                          HorizontalContentAlignment="Center"
+                                            VerticalContentAlignment="Center">
+                                <ComboBoxItem.Content>
+                                    <math:FormulaControl Formula="\div" Scale="16"/>
+                                </ComboBoxItem.Content>
+                            </ComboBoxItem>
+                        </ComboBox>
+                    </Border>
+
+                    <Grid Grid.Column="3">
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition/>
+                            <RowDefinition Height="8"/>
+                            <RowDefinition/>
+                        </Grid.RowDefinitions>
+
+                        <TextBox Grid.Row="0" 
+                            x:Name="textBoxNumeratorB"
+                            Width="32"
+                            Height="32"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            HorizontalContentAlignment="Center"
+                            VerticalContentAlignment="Center"
+                            Margin="0, 0, 0, 0"
+                            />
+
+                        <TextBox Grid.Row="2" 
+                             x:Name="textBoxDenominatorB"
+                             Width="32"
+                             Height="32"
+                             HorizontalAlignment="Center"
+                             VerticalAlignment="Top"
+                             HorizontalContentAlignment="Center"
+                             VerticalContentAlignment="Center"
+                             Margin="0, 0, 0, 0"
+                             />
+                        <Rectangle 
+                            Margin="0, 1, 0, 0"
+                            HorizontalAlignment="Center" 
+                            Height="2" 
+                            Grid.Row="1" 
+                            Stroke="Black" 
+                            VerticalAlignment="Top" 
+                            Width="32" 
+                            RenderTransformOrigin="0.5,0.5">
+                            <Rectangle.RenderTransform>
+                                <TransformGroup>
+                                    <ScaleTransform ScaleY="1"/>
+                                    <SkewTransform/>
+                                    <RotateTransform/>
+                                    <TranslateTransform/>
+                                </TransformGroup>
+                            </Rectangle.RenderTransform>
+                        </Rectangle>
+
+                    </Grid>
+
+                    <Label Grid.Column="4"
+                           Content="="
+                           FontSize="32"
+                           Width="32"
+                           Height="58"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"
+                           HorizontalContentAlignment="Center"
+                           VerticalContentAlignment="Top"
+                           Margin="0, 0, 0, 5"/>
+
+                    <Grid Grid.Column="5">
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition/>
+                            <RowDefinition Height="8"/>
+                            <RowDefinition/>
+                        </Grid.RowDefinitions>
+
+                        <TextBox Grid.Row="0" 
+                        x:Name="textBoxNumeratorResult"
+                        Width="32"
+                        Height="32"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center"
+                        HorizontalContentAlignment="Center"
+                        VerticalContentAlignment="Center"
+                        Margin="0, 0, 0, 0"
+                        IsEnabled="False"
+                        />
+
+                        <TextBox Grid.Row="2" 
+                        x:Name="textBoxDenominatorResult"
+                        Width="32"
+                        Height="32"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Top"
+                        HorizontalContentAlignment="Center"
+                        VerticalContentAlignment="Center"
+                        Margin="0, 0, 0, 0"
+                        IsEnabled="False"
+                        />
+
+                        <Rectangle 
+                            Margin="0, 1, 0, 0"
+                            HorizontalAlignment="Center" 
+                            Height="2" 
+                            Grid.Row="1" 
+                            Stroke="Black" 
+                            VerticalAlignment="Top" 
+                            Width="32" 
+                            RenderTransformOrigin="0.5,0.5">
+                            <Rectangle.RenderTransform>
+                                <TransformGroup>
+                                    <ScaleTransform ScaleY="1"/>
+                                    <SkewTransform/>
+                                    <RotateTransform/>
+                                    <TranslateTransform/>
+                                </TransformGroup>
+                            </Rectangle.RenderTransform>
+                        </Rectangle>
+
+                    </Grid>
+
+                </Grid>
+
+                <Label Grid.Row="0"
+                       Content="Выражение"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center"
+                        FontSize="14"/>
+
+            </Grid>
+        </Border>
+
+        <Button
+            Grid.Row="1"
+            Content="Рассчитать"
+            Width="200"
+            Height="24"
+            Click="CalculateButton_Click"/>
+
     </Grid>
 </Window>

@@ -6,13 +6,17 @@ namespace FractionCalculatorModel
 {
     public class Fraction : IComparable<Fraction>
     {
-        public int Numerator { get; set; }
-        public int Denominator { get; set; }
+        private int Numerator { get; set; }
+        private int Denominator { get; set; }
         public Fraction(int numerator, int denominator) 
         {
             Numerator = numerator;
             Denominator = denominator;
         }
+
+        public int GetNumerator() { return Numerator; }
+        public int GetDenominator() { return Denominator; }
+
         public int CompareTo(Fraction fraction)
         {
             if (fraction is null) throw new ArgumentNullException(nameof(fraction));
@@ -31,7 +35,7 @@ namespace FractionCalculatorModel
                 else
                     denominator = denominator % numerator;
 
-                return GetGreatesCommmonDivisor(numerator, denominator);
+                return GetGreatesCommmonDivisor(Math.Abs(numerator), Math.Abs(denominator));
             }
             else
                 return numerator + denominator;
