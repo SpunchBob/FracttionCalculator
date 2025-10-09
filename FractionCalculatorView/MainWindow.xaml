@@ -6,69 +6,96 @@
         xmlns:local="clr-namespace:FractionCalculatorView"
         xmlns:math="clr-namespace:WpfMath.Controls;assembly=WpfMath"
         mc:Ignorable="d"
-        Title="Fraction calculator" Height="200" Width="300" Icon="/calculator.png">
+        Title="Fraction calculator" Height="410" Width="300" Icon="/calculator.png" ResizeMode="NoResize">
     <Window.Resources>
 
-        <Style x:Key="NoArrowComboBox" TargetType="{x:Type ComboBox}">
-    <Setter Property="Background" Value="Transparent"/>
-    <Setter Property="BorderBrush" Value="Transparent"/>
-    <Setter Property="BorderThickness" Value="0"/>
-    <Setter Property="Padding" Value="0"/>
-    <Setter Property="Foreground" Value="Black"/>
-    <Setter Property="HorizontalContentAlignment" Value="Center"/>
-    <Setter Property="VerticalContentAlignment" Value="Center"/>
-    
-    <Setter Property="Template">
-        <Setter.Value>
-            <ControlTemplate TargetType="{x:Type ComboBox}">
-                <Grid x:Name="MainGrid">
-                    <ToggleButton x:Name="ToggleButton"
-                                  Background="Transparent"
-                                  BorderBrush="Transparent"
-                                  BorderThickness="0"
-                                  IsChecked="{Binding IsDropDownOpen, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}"
-                                  Padding="0">
-                        <ToggleButton.Template>
-                            <ControlTemplate TargetType="{x:Type ToggleButton}">
-                                <Border Background="Transparent"
-                                        BorderBrush="Transparent"
-                                        BorderThickness="0">
-                                    <ContentPresenter x:Name="ContentSite"
-                                                      Content="{TemplateBinding Content}"
-                                                      ContentTemplate="{TemplateBinding ContentTemplate}"
-                                                      HorizontalAlignment="Center"
-                                                      VerticalAlignment="Center"/>
-                                </Border>
-                            </ControlTemplate>
-                        </ToggleButton.Template>
-                        
-                        <ToggleButton.Content>
-                            <ContentPresenter Content="{TemplateBinding SelectionBoxItem}"
-                                              ContentTemplate="{TemplateBinding SelectionBoxItemTemplate}"
-                                              HorizontalAlignment="Center"
-                                              VerticalAlignment="Center"/>
-                        </ToggleButton.Content>
-                    </ToggleButton>
+        <Style x:Name="ListBox_Style" TargetType="ListBox">
 
-                    <Popup x:Name="PART_Popup"
-                           Placement="Bottom"
-                           PlacementTarget="{Binding ElementName=MainGrid}"
-                           AllowsTransparency="True"
-                           IsOpen="{Binding IsDropDownOpen, RelativeSource={RelativeSource TemplatedParent}}">
-                        <Border Background="White"
-                                BorderBrush="#FFABADB3"
-                                BorderThickness="1"
-                                CornerRadius="2">
-                            <ScrollViewer MaxHeight="150">
-                                <ItemsPresenter/>
+            <Setter Property="Template">
+
+                <Setter.Value>
+
+                    <ControlTemplate TargetType="ListBox">
+                        <Border
+                            Background="White"
+                            BorderBrush="Black"
+                            BorderThickness="1"
+                            CornerRadius="4">
+                            <ScrollViewer Margin="0"
+                                          Focusable="false"
+                                          VerticalScrollBarVisibility="Hidden">
+                                <StackPanel Margin="2"
+                                            IsItemsHost="True"/>
                             </ScrollViewer>
                         </Border>
-                    </Popup>
-                </Grid>
-            </ControlTemplate>
-        </Setter.Value>
-    </Setter>
-</Style>
+                    </ControlTemplate>
+
+                </Setter.Value>
+
+            </Setter>
+
+        </Style>
+    
+        <Style x:Key="NoArrowComboBox" TargetType="{x:Type ComboBox}">
+        <Setter Property="Background" Value="Transparent"/>
+        <Setter Property="BorderBrush" Value="Transparent"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="Padding" Value="0"/>
+        <Setter Property="Foreground" Value="Black"/>
+        <Setter Property="HorizontalContentAlignment" Value="Center"/>
+        <Setter Property="VerticalContentAlignment" Value="Center"/>
+
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="{x:Type ComboBox}">
+                        <Grid x:Name="MainGrid">
+                            <ToggleButton x:Name="ToggleButton"
+                                      Background="Transparent"
+                                      BorderBrush="Transparent"
+                                      BorderThickness="0"
+                                      IsChecked="{Binding IsDropDownOpen, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}"
+                                      Padding="0">
+                                <ToggleButton.Template>
+                                    <ControlTemplate TargetType="{x:Type ToggleButton}">
+                                        <Border Background="Transparent"
+                                            BorderBrush="Transparent"
+                                            BorderThickness="0">
+                                            <ContentPresenter x:Name="ContentSite"
+                                                          Content="{TemplateBinding Content}"
+                                                          ContentTemplate="{TemplateBinding ContentTemplate}"
+                                                          HorizontalAlignment="Center"
+                                                          VerticalAlignment="Center"/>
+                                        </Border>
+                                    </ControlTemplate>
+                                </ToggleButton.Template>
+
+                                <ToggleButton.Content>
+                                    <ContentPresenter Content="{TemplateBinding SelectionBoxItem}"
+                                                  ContentTemplate="{TemplateBinding SelectionBoxItemTemplate}"
+                                                  HorizontalAlignment="Center"
+                                                  VerticalAlignment="Center"/>
+                                </ToggleButton.Content>
+                            </ToggleButton>
+
+                            <Popup x:Name="PART_Popup"
+                               Placement="Bottom"
+                               PlacementTarget="{Binding ElementName=MainGrid}"
+                               AllowsTransparency="True"
+                               IsOpen="{Binding IsDropDownOpen, RelativeSource={RelativeSource TemplatedParent}}">
+                                <Border Background="White"
+                                    BorderBrush="#FFABADB3"
+                                    BorderThickness="1"
+                                    CornerRadius="2">
+                                    <ScrollViewer MaxHeight="150">
+                                        <ItemsPresenter/>
+                                    </ScrollViewer>
+                                </Border>
+                            </Popup>
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
 
         <Style x:Name="TextBox_Style" TargetType="TextBox">
 
@@ -144,8 +171,9 @@
     <Grid>
 
         <Grid.RowDefinitions>
-            <RowDefinition/>
+            <RowDefinition Height="130"/>
             <RowDefinition Height="32"/>
+            <RowDefinition Height="210"/>
         </Grid.RowDefinitions>
 
         <Border
@@ -253,10 +281,8 @@
                             </ComboBoxItem>
                             <ComboBoxItem Height="32"
                                           HorizontalContentAlignment="Center"
-                                          VerticalContentAlignment="Center">
-                                <ComboBoxItem.Content>
-                                    <math:FormulaControl Formula="-"/>
-                                </ComboBoxItem.Content>
+                                          VerticalContentAlignment="Center"
+                                          Content="-">
                             </ComboBoxItem>
                             <ComboBoxItem Height="32"
                                           HorizontalContentAlignment="Center"
@@ -406,6 +432,40 @@
             Width="200"
             Height="24"
             Click="CalculateButton_Click"/>
+
+        <Border Grid.Row="2"
+            Background="WhiteSmoke"
+            BorderBrush="Black"
+            BorderThickness="1"
+            CornerRadius="10"
+            Width="260"
+            Height="200"
+            Margin="0,3,0,0">
+
+            <Grid>
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="32"/>
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+
+                <Label Grid.Row="0"
+                       Content="Вычисленные примеры"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center"
+                       FontSize="14"/>
+
+
+                <ListBox Grid.Row="1"
+                         x:Name="fractionsList"
+                         HorizontalAlignment="Center"
+                         VerticalAlignment="Center"
+                         Width="240"
+                         Height="150"/>
+
+            </Grid>
+            
+        </Border>
 
     </Grid>
 </Window>

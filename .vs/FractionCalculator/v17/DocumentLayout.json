@@ -1,22 +1,36 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\\u0428\u0443\u0440\u0430\\Desktop\\C#\\FractionCalculator\\",
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}|FractionCalculatorView\\FractionCalculatorView.csproj|c:\\users\\\u0448\u0443\u0440\u0430\\desktop\\c#\\fractioncalculator\\fractioncalculatorview\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}|FractionCalculatorView\\FractionCalculatorView.csproj|c:\\users\\user\\desktop\\c#\\fracttioncalculator\\fractioncalculatorview\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}|FractionCalculatorView\\FractionCalculatorView.csproj|solutionrelative:fractioncalculatorview\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}|FractionCalculatorView\\FractionCalculatorView.csproj|C:\\Users\\\u0428\u0443\u0440\u0430\\Desktop\\C#\\FractionCalculator\\fractioncalculatorview\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}|FractionCalculatorView\\FractionCalculatorView.csproj|solutionrelative:fractioncalculatorview\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}|FractionCalculatorView\\FractionCalculatorView.csproj|c:\\users\\user\\desktop\\c#\\fracttioncalculator\\fractioncalculatorview\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}|FractionCalculatorView\\FractionCalculatorView.csproj|solutionrelative:fractioncalculatorview\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D76F9380-39ED-43A7-ADD8-554D83FC3BDB}|FractionCalculatorModel\\FractionCalculatorModel.csproj|C:\\Users\\\u0428\u0443\u0440\u0430\\Desktop\\C#\\FractionCalculator\\fractioncalculatormodel\\fraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D76F9380-39ED-43A7-ADD8-554D83FC3BDB}|FractionCalculatorModel\\FractionCalculatorModel.csproj|C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\fractioncalculatormodel\\fraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D76F9380-39ED-43A7-ADD8-554D83FC3BDB}|FractionCalculatorModel\\FractionCalculatorModel.csproj|solutionrelative:fractioncalculatormodel\\fraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}|FractionCalculatorView\\FractionCalculatorView.csproj|C:\\Users\\\u0428\u0443\u0440\u0430\\Desktop\\C#\\FractionCalculator\\fractioncalculatorview\\calculator.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "AbsoluteMoniker": "D:0:0:{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}|FractionCalculatorView\\FractionCalculatorView.csproj|C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\fractioncalculatorview\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}|FractionCalculatorView\\FractionCalculatorView.csproj|solutionrelative:fractioncalculatorview\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}|FractionCalculatorView\\FractionCalculatorView.csproj|C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\fractioncalculatorview\\calculator.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
       "RelativeMoniker": "D:0:0:{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}|FractionCalculatorView\\FractionCalculatorView.csproj|solutionrelative:fractioncalculatorview\\calculator.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D76F9380-39ED-43A7-ADD8-554D83FC3BDB}|FractionCalculatorModel\\FractionCalculatorModel.csproj|c:\\users\\user\\desktop\\c#\\fracttioncalculator\\fractioncalculatormodel\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D76F9380-39ED-43A7-ADD8-554D83FC3BDB}|FractionCalculatorModel\\FractionCalculatorModel.csproj|solutionrelative:fractioncalculatormodel\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|FractionCalculatorView||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|FractionCalculatorModel||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0428\u0443\u0440\u0430\\AppData\\Local\\Temp\\.vsdbgsrc\\1863b71474f433c58f45c9dd62556bb7e3fea00d27749722512e6fe4b8a2ecf0\\XamlReader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
@@ -25,10 +39,10 @@
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0428\u0443\u0440\u0430\\AppData\\Local\\Temp\\.vsdbgsrc\\9286243d7f0ef4728537b756c4f263e4bfa331ecb493f73b0389981b9950496c\\ControlTemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|FractionCalculatorModel||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+      "AbsoluteMoniker": "D:0:0:{D76F9380-39ED-43A7-ADD8-554D83FC3BDB}|FractionCalculatorModel\\FractionCalculatorModel.csproj|c:\\users\\user\\desktop\\c#\\fracttioncalculator\\fractioncalculatormodel\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|FractionCalculatorView||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+      "AbsoluteMoniker": "D:0:0:{F3231EBA-26D2-4E9F-812C-0FC7026BBEE0}|FractionCalculatorView\\FractionCalculatorView.csproj|c:\\users\\user\\desktop\\c#\\fracttioncalculator\\fractioncalculatorview\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,12 +52,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 312,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 8,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
@@ -51,11 +61,37 @@
             {
               "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\FractionCalculatorModel\\packages.config",
+              "RelativeDocumentMoniker": "FractionCalculatorModel\\packages.config",
+              "ToolTip": "C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\FractionCalculatorModel\\packages.config",
+              "RelativeToolTip": "FractionCalculatorModel\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-09T19:09:49.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\FractionCalculatorView\\packages.config",
+              "RelativeDocumentMoniker": "FractionCalculatorView\\packages.config",
+              "ToolTip": "C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\FractionCalculatorView\\packages.config",
+              "RelativeToolTip": "FractionCalculatorView\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-09T19:09:48.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "ControlTemplate.cs",
               "DocumentMoniker": "C:\\Users\\\u0428\u0443\u0440\u0430\\AppData\\Local\\Temp\\.vsdbgsrc\\9286243d7f0ef4728537b756c4f263e4bfa331ecb493f73b0389981b9950496c\\ControlTemplate.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\9286243d7f0ef4728537b756c4f263e4bfa331ecb493f73b0389981b9950496c\\ControlTemplate.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\\u0428\u0443\u0440\u0430\\AppData\\Local\\Temp\\.vsdbgsrc\\9286243d7f0ef4728537b756c4f263e4bfa331ecb493f73b0389981b9950496c\\ControlTemplate.cs",
               "ToolTip": "C:\\Users\\\u0428\u0443\u0440\u0430\\AppData\\Local\\Temp\\.vsdbgsrc\\9286243d7f0ef4728537b756c4f263e4bfa331ecb493f73b0389981b9950496c\\ControlTemplate.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
-              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\9286243d7f0ef4728537b756c4f263e4bfa331ecb493f73b0389981b9950496c\\ControlTemplate.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\..\\..\\\u0428\u0443\u0440\u0430\\AppData\\Local\\Temp\\.vsdbgsrc\\9286243d7f0ef4728537b756c4f263e4bfa331ecb493f73b0389981b9950496c\\ControlTemplate.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
               "ViewState": "AgIAAG4AAAAAAAAAAAAkwIIAAAADAAAAAQAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-08T06:59:22.082Z",
@@ -63,81 +99,86 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\\u0428\u0443\u0440\u0430\\Desktop\\C#\\FractionCalculator\\FractionCalculatorView\\MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\FractionCalculatorView\\MainWindow.xaml",
               "RelativeDocumentMoniker": "FractionCalculatorView\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\\u0428\u0443\u0440\u0430\\Desktop\\C#\\FractionCalculator\\FractionCalculatorView\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\FractionCalculatorView\\MainWindow.xaml",
               "RelativeToolTip": "FractionCalculatorView\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-06T14:34:11.169Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "FractionCalculatorView",
-              "DocumentMoniker": "C:\\Users\\\u0428\u0443\u0440\u0430\\Desktop\\C#\\FractionCalculator\\FractionCalculatorView\\FractionCalculatorView.csproj",
-              "RelativeDocumentMoniker": "FractionCalculatorView\\FractionCalculatorView.csproj",
-              "ToolTip": "C:\\Users\\\u0428\u0443\u0440\u0430\\Desktop\\C#\\FractionCalculator\\FractionCalculatorView\\FractionCalculatorView.csproj",
-              "RelativeToolTip": "FractionCalculatorView\\FractionCalculatorView.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-10-06T17:43:48.782Z"
+              "WhenOpened": "2025-10-06T14:34:11.169Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "FractionCalculatorView",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\FractionCalculatorView\\FractionCalculatorView.csproj",
+              "RelativeDocumentMoniker": "FractionCalculatorView\\FractionCalculatorView.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\FractionCalculatorView\\FractionCalculatorView.csproj",
+              "RelativeToolTip": "FractionCalculatorView\\FractionCalculatorView.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-06T17:43:48.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "FractionCalculatorModel",
-              "DocumentMoniker": "C:\\Users\\\u0428\u0443\u0440\u0430\\Desktop\\C#\\FractionCalculator\\FractionCalculatorModel\\FractionCalculatorModel.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\FractionCalculatorModel\\FractionCalculatorModel.csproj",
               "RelativeDocumentMoniker": "FractionCalculatorModel\\FractionCalculatorModel.csproj",
-              "ToolTip": "C:\\Users\\\u0428\u0443\u0440\u0430\\Desktop\\C#\\FractionCalculator\\FractionCalculatorModel\\FractionCalculatorModel.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\FractionCalculatorModel\\FractionCalculatorModel.csproj",
               "RelativeToolTip": "FractionCalculatorModel\\FractionCalculatorModel.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-10-06T17:43:10.532Z"
+              "WhenOpened": "2025-10-06T17:43:10.532Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Fraction.cs",
-              "DocumentMoniker": "C:\\Users\\\u0428\u0443\u0440\u0430\\Desktop\\C#\\FractionCalculator\\FractionCalculatorModel\\Fraction.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\FractionCalculatorModel\\Fraction.cs",
               "RelativeDocumentMoniker": "FractionCalculatorModel\\Fraction.cs",
-              "ToolTip": "C:\\Users\\\u0428\u0443\u0440\u0430\\Desktop\\C#\\FractionCalculator\\FractionCalculatorModel\\Fraction.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\FractionCalculatorModel\\Fraction.cs",
               "RelativeToolTip": "FractionCalculatorModel\\Fraction.cs",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAuwHoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwHoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T17:31:50.037Z"
+              "WhenOpened": "2025-10-06T17:31:50.037Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\\u0428\u0443\u0440\u0430\\Desktop\\C#\\FractionCalculator\\FractionCalculatorView\\MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\FractionCalculatorView\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "FractionCalculatorView\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\\u0428\u0443\u0440\u0430\\Desktop\\C#\\FractionCalculator\\FractionCalculatorView\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\FractionCalculatorView\\MainWindow.xaml.cs",
               "RelativeToolTip": "FractionCalculatorView\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-06T14:34:10.63Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "calculator.png",
-              "DocumentMoniker": "C:\\Users\\\u0428\u0443\u0440\u0430\\Desktop\\C#\\FractionCalculator\\FractionCalculatorView\\calculator.png",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\FractionCalculatorView\\calculator.png",
               "RelativeDocumentMoniker": "FractionCalculatorView\\calculator.png",
-              "ToolTip": "C:\\Users\\\u0428\u0443\u0440\u0430\\Desktop\\C#\\FractionCalculator\\FractionCalculatorView\\calculator.png",
+              "ToolTip": "C:\\Users\\User\\Desktop\\C#\\FracttionCalculator\\FractionCalculatorView\\calculator.png",
               "RelativeToolTip": "FractionCalculatorView\\calculator.png",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
-              "WhenOpened": "2025-10-08T08:15:17.559Z"
+              "WhenOpened": "2025-10-08T08:15:17.559Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 8,
               "Title": "XamlReader.cs",
               "DocumentMoniker": "C:\\Users\\\u0428\u0443\u0440\u0430\\AppData\\Local\\Temp\\.vsdbgsrc\\1863b71474f433c58f45c9dd62556bb7e3fea00d27749722512e6fe4b8a2ecf0\\XamlReader.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\1863b71474f433c58f45c9dd62556bb7e3fea00d27749722512e6fe4b8a2ecf0\\XamlReader.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\\u0428\u0443\u0440\u0430\\AppData\\Local\\Temp\\.vsdbgsrc\\1863b71474f433c58f45c9dd62556bb7e3fea00d27749722512e6fe4b8a2ecf0\\XamlReader.cs",
               "ToolTip": "C:\\Users\\\u0428\u0443\u0440\u0430\\AppData\\Local\\Temp\\.vsdbgsrc\\1863b71474f433c58f45c9dd62556bb7e3fea00d27749722512e6fe4b8a2ecf0\\XamlReader.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
-              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\1863b71474f433c58f45c9dd62556bb7e3fea00d27749722512e6fe4b8a2ecf0\\XamlReader.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\..\\..\\\u0428\u0443\u0440\u0430\\AppData\\Local\\Temp\\.vsdbgsrc\\1863b71474f433c58f45c9dd62556bb7e3fea00d27749722512e6fe4b8a2ecf0\\XamlReader.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
               "ViewState": "AgIAAJgBAAAAAAAAAAAAALIBAAACAAAAAQAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-08T08:13:40.313Z",

@@ -1,16 +1,29 @@
 ﻿using System;
+using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using System.Windows;
 using System.Windows.Controls;
 using FractionCalculatorModel;
+using WpfMath.Controls;
 
 namespace FractionCalculatorView
 {
     public partial class MainWindow : Window
     {
+        private List<Fraction> fractions = new List<Fraction>();
         public MainWindow()
         {
             InitializeComponent();
             DataGrid dataGrid = new DataGrid();
+        }
+        private void ListBoxUpdater(ListBox box) 
+        {
+            fractions.Sort();
+            box.Items.Clear();
+            foreach (Fraction fraction in fractions) 
+            {
+                box.Items.Add(fraction.ShowFraction());
+            }
         }
         private void CalculateButton_Click(object sender, RoutedEventArgs eventArgs) 
         {
@@ -41,6 +54,8 @@ namespace FractionCalculatorView
 
                 textBoxNumeratorResult.Text = result.GetNumerator().ToString();
                 textBoxDenominatorResult.Text = result.GetDenominator().ToString();
+                fractions.Add(result);
+                ListBoxUpdater(fractionsList);
             }
             catch (Exception ex) { MessageBox.Show(ex.Message); }
         }
